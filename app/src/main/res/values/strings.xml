@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AppLock</string>
+    <string name="accessibility_service_label">AppLock アプリ監視</string>
+    <string name="accessibility_service_description">選択したアプリがブロック期間中に起動されたことを検出し、利用を制限します。</string>
+</resources>
